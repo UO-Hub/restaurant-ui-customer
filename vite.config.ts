@@ -12,11 +12,6 @@ export default defineConfig(({ mode }) => ({
     },
   },
   plugins: [react()],
-  build: {
-    rollupOptions: {
-      external: ["@tanstack/query-core"],
-    },
-  },
   resolve: {
     alias: {
       "@": path.resolve(path.dirname(fileURLToPath(import.meta.url)), "./src"),
