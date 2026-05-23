@@ -1,15 +1,14 @@
 {
-    "name": "demo-landing",
+    "name": "@uo/uorder-customer-ui",
     "version": "1.0.0",
-    "description": "React TypeScript demo landing app",
+    "description": "React TypeScript Customer UI app",
     "type": "module",
     "scripts": {
         "dev": "vite",
         "build": "tsc && vite build",
         "preview": "vite preview",
         "lint": "eslint src --ext ts,tsx",
-        "wrangler:login": "npx wrangler login",
-        "deploy": "npx wrangler deploy"
+        "wrangler:login": "npx wrangler login"
     },
     "dependencies": {
         "@tanstack/react-query": "^5.100.10",
